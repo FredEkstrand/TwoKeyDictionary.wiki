@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2019.4.7.0" projectFile="C:\SoftwareArtifacts\TwoKeyDictionary\TwoKeyDictionaryDoc.shfbproj" started="8/3/2020 1:24:13 PM">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+    C:\SoftwareArtifacts\TwoKeyDictionary
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
+Using framework reflection data for &#39;.NET Framework 4.0&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\SoftwareProjects\TwoKeyDictionary\TwoKeyDictionaryMain\bin\Debug\TwoKeyDictionary.dll
+    Found assembly &#39;C:\SoftwareProjects\TwoKeyDictionary\TwoKeyDictionaryMain\bin\Debug\TwoKeyDictionary.dll&#39;
+Source: C:\SoftwareProjects\TwoKeyDictionary\TwoKeyDictionaryMain\bin\Debug\TwoKeyDictionary.xml
+
+Copying XML comments files
+    C:\SoftwareProjects\TwoKeyDictionary\TwoKeyDictionaryMain\bin\Debug\TwoKeyDictionary.xml -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\TwoKeyDictionary.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0190
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0020
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files (x86)\MSBuild\14.0\bin\amd64\MSBuild.exe - GenerateRefInfo.proj]
+Build started 8/3/2020 1:24:15 PM.
+Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\GenerateRefInfo.proj&quot; on node 1 (default targets).
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Found a current program database (PDB) file for &#39;C:\SoftwareProjects\TwoKeyDictionary\TwoKeyDictionaryMain\bin\Debug\TwoKeyDictionary.dll&#39;.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Source code location not found for Ekstrand.Collections.Generic.IReadOnlyCollection`1
+  Wrote information on 2 namespaces, 13 types, and 140 members
+  Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
+  XslTransform (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Done Building Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\GenerateRefInfo.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:02.07
+    Last step completed in 00:00:02.6738
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Program Files (x86)\MSBuild\14.0\bin\amd64\MSBuild.exe - TransformManifest.proj]
+Build started 8/3/2020 1:24:17 PM.
+Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\TransformManifest.proj&quot; on node 1 (default targets).
+TransformManifest:
+  XslTransform (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.ungrouped&quot;.
+  AddNamespaceGroups (v2019.4.7.0)
+  Copyright c 2006-2019, Eric Woodruff, All Rights Reserved
+  Added 0 namespace group entries
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
+  XslTransform (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_1 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(Ekstrand.Collections.Generic.TwoKeyDictionary{`0,`1,`2})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_2 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(Ekstrand.Collections.Generic.TwoKeyDictionary{`0,`1,`2},System.Collections.Generic.IEqualityComparer{`0},System.Collections.Generic.IEqualityComparer{`1})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_3 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Collections.Generic.IEqualityComparer{`0})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_4 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Collections.Generic.IEqualityComparer{`0},System.Collections.Generic.IEqualityComparer{`1})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_5 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Collections.Generic.IEqualityComparer{`1})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_6 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Int32)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_7 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Int32,System.Collections.Generic.IEqualityComparer{`0},System.Collections.Generic.IEqualityComparer{`1})
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3__ctor_8 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Add_1 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Add(System.Object,System.Object,System.Object)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Add_2 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Add(`0,`1,`2)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Contains_1 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Contains(System.Object)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_CopyTo_1 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.CopyTo(System.Array,System.Int32)
+    Unique name P_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Item_1 generated for P:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Item(`0)
+    Unique name P_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Item_2 generated for P:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Item(`1)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Remove_1 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Remove(System.Object)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Remove_2 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Remove(`0)
+    Unique name M_Ekstrand_Collections_Generic_TwoKeyDictionary_3_Remove_3 generated for M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Remove(`1)
+  XslTransform (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+Done Building Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\TransformManifest.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:01.30
+    Last step completed in 00:00:01.5378
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.0180
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Program Files (x86)\MSBuild\14.0\bin\amd64\MSBuild.exe - GenerateIntermediateTOC.proj]
+Build started 8/3/2020 1:24:19 PM.
+Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
+GenerateIntermediateTOC:
+  XslTransform (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
+Done Building Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\GenerateIntermediateTOC.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.24
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00.4860
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00.2930
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\sandcastle.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00.0050
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+[C:\Program Files (x86)\MSBuild\14.0\bin\amd64\MSBuild.exe - BuildTopics.proj]
+Build started 8/3/2020 1:24:19 PM.
+Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj&quot; on node 1 (default targets).
+BuildTopics:
+  BuildAssembler (v2019.4.7.0)
+  Copyright c 2006-2019, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2019, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+  Processing topics...
+BuildAssembler : warning : ResolveReferenceLinksComponent: [T:Ekstrand.Collections.ITwoKeyDictionary] MSDN web service failed.  No further look ups will be performed for this build. [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : Reason: Unable to connect to the remote server [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 65.52.103.105:80 [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.ITwoKeyDictionary.Remove(System.Object)] Missing &lt;param name=&quot;key&quot;/&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.Contains(Ekstrand.Collections.Generic.TwoKeyValueTriple{`0,`1,`2})] Missing &lt;returns&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.ValueCollection.System#Collections#Generic#ICollection{TValue}#Contains(`2)] Missing &lt;returns&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.ValueCollection.System#Collections#Generic#ICollection{TValue}#Contains(`2)] Missing &lt;param name=&quot;item&quot;/&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.ValueCollection.System#Collections#Generic#ICollection{TValue}#Remove(`2)] Missing &lt;returns&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ekstrand.Collections.Generic.TwoKeyDictionary`3.ValueCollection.System#Collections#Generic#ICollection{TValue}#Remove(`2)] Missing &lt;param name=&quot;item&quot;/&gt; documentation [C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj]
+  Processed 188 topic(s)
+  7 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 5 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
+Done Building Project &quot;C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\BuildTopics.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:48.32
+    Last step completed in 00:00:48.6483
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0060
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\SoftwareArtifacts\TwoKeyDictionary\Doc\Temp\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00.1680
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+[C:\Program Files (x86)\MSBuild\14.0\bin\amd64\MSBuild.exe - GenerateMarkdownContent.proj]
+  Finished generating 188 topics
+  Copying content to output folder...
+  Finished copying 231 files
+    Last step completed in 00:00:02.3473
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.1917
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 8/3/2020 1:25:10 PM.  Total time: 00:00:57.9809
+
+</buildStep>
+</shfbBuild>
