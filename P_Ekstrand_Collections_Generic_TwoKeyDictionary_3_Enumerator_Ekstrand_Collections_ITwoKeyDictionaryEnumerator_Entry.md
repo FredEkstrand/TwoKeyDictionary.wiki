@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Enumerator.ITwoKeyDictionaryEnumerator.Entry Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The element in the dictionary at the current position of the enumerator, as a DictionaryEntry.
 

@@ -1,5 +1,5 @@
 # ITwoKeyDictionary.Values Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets an ICollection<T> containing the values of the ITwoKeyValueTriple<TKeyA,TKeyB,TValue>.
 

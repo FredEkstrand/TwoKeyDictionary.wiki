@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Item Property (*TKeyB*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets or sets the value associated with the specified B-key.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).IsReadOnly Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value that indicates whether the dictionary is read-only.
 

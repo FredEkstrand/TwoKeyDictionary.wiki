@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*) Constructor (TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the Dictionary<TKeyA,TKeyB,TValue> and uses the default equality comparer for the key type.
 

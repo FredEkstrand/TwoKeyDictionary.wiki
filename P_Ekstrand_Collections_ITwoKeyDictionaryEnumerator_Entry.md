@@ -1,5 +1,5 @@
 # ITwoKeyDictionaryEnumerator.Entry Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets both the A-key, B-key and the value of the current dictionary entry.
 

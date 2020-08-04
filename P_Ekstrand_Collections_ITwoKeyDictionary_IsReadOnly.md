@@ -1,5 +1,5 @@
 # ITwoKeyDictionary.IsReadOnly Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value indicating whether the ICollection<T> is read-only.
 

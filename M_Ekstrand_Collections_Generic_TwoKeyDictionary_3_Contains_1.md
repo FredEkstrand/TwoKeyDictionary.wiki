@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Contains Method (Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The key to locate in the IDictionary.
 

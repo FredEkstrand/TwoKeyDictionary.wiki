@@ -1,5 +1,5 @@
 # IReadOnlyCollection(*T*) Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a strongly-typed, read-only collection of elements.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Clear Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes all keys and values from the Dictionary<TKeyA,TKeyB,TValue>.
 

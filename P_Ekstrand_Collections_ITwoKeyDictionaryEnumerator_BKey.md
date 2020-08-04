@@ -1,5 +1,5 @@
 # ITwoKeyDictionaryEnumerator.BKey Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the B-key of the current dictionary entry.
 

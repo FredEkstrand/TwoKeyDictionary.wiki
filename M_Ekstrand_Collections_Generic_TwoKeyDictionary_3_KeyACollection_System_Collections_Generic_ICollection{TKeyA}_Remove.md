@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyACollection.ICollection(*TKeyA*).Remove Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes the first occurrence of a specific object from the ICollection<T>. This implementation always throws NotSupportedException.
 

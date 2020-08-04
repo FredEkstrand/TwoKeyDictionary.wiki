@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).OnDeserialization Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Implements the ISerializable interface and raises the deserialization event when the deserialization is complete.
 

@@ -1,5 +1,5 @@
 # ITwoKeyDictionary.Add Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds an element with the provided A-key, B-key and value to the ITwoKeyDictionary<TKeyA,TKeyB,TValue>.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.ICollection(*TKeyB*).Add Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds an item to the ICollection<T>. This implementation always throws NotSupportedException.
 

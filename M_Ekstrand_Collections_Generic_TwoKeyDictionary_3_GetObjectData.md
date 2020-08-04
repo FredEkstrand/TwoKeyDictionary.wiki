@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).GetObjectData Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Implements the ISerializable interface and returns the data needed to serialize the Dictionary<TKeyA,TKeyB,TValue> instance.
 

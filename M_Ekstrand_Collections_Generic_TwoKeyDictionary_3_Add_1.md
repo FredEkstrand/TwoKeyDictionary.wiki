@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Add Method (Object, Object, Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds the specified key and value to the dictionary.
 

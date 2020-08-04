@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).CopyTo Method (TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*)[], Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Copies the elements of the ICollection<T> to an array of type TwoKeyValueTriple<TKeyA,TKeyB,TValue>, starting at the specified array index.
 

@@ -1,5 +1,4 @@
 # Ekstrand.Collections Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_Ekstrand_Collections_TwoKeyDictionaryEntry">TwoKeyDictionaryEntry</a></td><td>

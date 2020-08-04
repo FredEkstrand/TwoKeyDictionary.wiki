@@ -1,5 +1,5 @@
 # IReadOnlyCollection(*T*) Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_Ekstrand_Collections_Generic_IReadOnlyCollection_1">IReadOnlyCollection(T)</a> generic type exposes the following members.
 

@@ -1,5 +1,5 @@
 # TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*).ToString Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a string representation of the TwoKeyValueTriple<TKeyA, TKeyB, TValue>, using the string representations of the key and value.
 

@@ -1,5 +1,5 @@
 # ITwoKeyDictionary.GetEnumerator Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns an enumerator that iterates through a collection.
 

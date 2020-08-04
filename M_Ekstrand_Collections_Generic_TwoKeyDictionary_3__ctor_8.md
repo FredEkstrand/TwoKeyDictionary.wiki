@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*) Constructor (SerializationInfo, StreamingContext)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the Dictionary<TKeyA,TKeyB,TValue> class with serialized data.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).IsSynchronized Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value that indicates whether access to the ICollection is synchronized(thread safe).
 

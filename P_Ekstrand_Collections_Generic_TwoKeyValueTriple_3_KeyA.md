@@ -1,5 +1,5 @@
 # TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*).KeyA Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the A-key in the A-key,B-key/value triple.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Remove Method (TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes a A-key, B-key and value from the dictionary.
 

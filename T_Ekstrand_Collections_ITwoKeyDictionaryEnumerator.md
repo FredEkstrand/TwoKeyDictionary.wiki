@@ -1,5 +1,5 @@
 # ITwoKeyDictionaryEnumerator Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Enumerates the elements of a nongeneric dictionary.
 

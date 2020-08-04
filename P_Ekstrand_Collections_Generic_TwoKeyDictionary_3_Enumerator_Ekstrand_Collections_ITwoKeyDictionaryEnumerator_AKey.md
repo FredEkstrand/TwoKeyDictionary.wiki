@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Enumerator.ITwoKeyDictionaryEnumerator.AKey Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the A-key of the element at the current position of the enumerator.
 

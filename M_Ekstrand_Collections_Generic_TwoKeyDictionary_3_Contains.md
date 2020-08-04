@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Contains Method (TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the ICollection<T> contains a specific key and value.
 

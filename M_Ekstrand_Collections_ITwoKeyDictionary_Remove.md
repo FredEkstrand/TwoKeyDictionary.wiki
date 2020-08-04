@@ -1,5 +1,5 @@
 # ITwoKeyDictionary.Remove Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes the element with the specified key from the ITwoKeyDictionary<TKeyA,TKeyB,TValue>.
 

@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Enumerator.Dispose Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Releases all resources used by the TwoKeyDictionary<TKeyA,TKeyB,TValue>.Enumerator.
 

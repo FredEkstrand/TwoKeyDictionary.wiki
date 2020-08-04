@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.Enumerator.IEnumerator.Reset Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets the enumerator to its initial position, which is before the first element in the collection.
 

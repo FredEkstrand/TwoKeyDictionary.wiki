@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).ITwoKeyDictionary.GetEnumerator Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns an IDictionaryEnumerator for the IDictionary.
 

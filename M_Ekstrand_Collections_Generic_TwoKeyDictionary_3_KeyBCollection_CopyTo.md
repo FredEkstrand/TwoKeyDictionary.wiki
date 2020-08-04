@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.CopyTo Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Copies the Dictionary<TKeyA,TKeyB,TValue>.KeyBCollection elements to an existing one-dimensional Array, starting at the specified array index.
 

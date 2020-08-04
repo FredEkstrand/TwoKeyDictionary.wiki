@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).CopyTo Method (Array, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Copies the elements of the ICollection<T> to an array, starting at the specified array index.
 

@@ -1,5 +1,5 @@
 # KeyBCollection Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_Ekstrand_Collections_Generic_TwoKeyDictionary_3_KeyBCollection">TwoKeyDictionary(TKeyA, TKeyB, TValue).KeyBCollection</a> type exposes the following members.
 

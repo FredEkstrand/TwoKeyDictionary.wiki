@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).ITwoKeyDictionary.BKeys Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a collection containing the B-keys in the Dictionary<TKeyA,TKeyB,TValue>.
 

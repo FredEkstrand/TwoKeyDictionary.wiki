@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.Enumerator.MoveNext Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Advances the enumerator to the next element of the TwoKeyDictionary<TKeyA,TKeyB,TValue>.KeyBCollection.
 

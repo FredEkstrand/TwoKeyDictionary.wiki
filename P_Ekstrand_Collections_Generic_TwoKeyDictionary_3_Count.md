@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Count Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the number of A-key/B-Key/value triple contained in the Dictionary<TKeyA,TKeyB,TValue>.
 

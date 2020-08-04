@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.Count Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the number of elements contained in the Dictionary<TKeyA,TKeyB,TValue>.KeyBCollection.
 

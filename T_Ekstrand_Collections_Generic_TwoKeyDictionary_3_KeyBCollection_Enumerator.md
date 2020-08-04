@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.Enumerator Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Enumerates the elements of a TwoKeyDictionary<TKeyA,TKeyB,TValue>.KeyBCollection.
 

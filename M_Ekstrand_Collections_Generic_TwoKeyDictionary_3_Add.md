@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Add Method (TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds the specified value to the ICollection<T> with the specified key.
 

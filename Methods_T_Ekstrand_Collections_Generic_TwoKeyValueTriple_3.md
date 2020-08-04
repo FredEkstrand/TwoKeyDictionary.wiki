@@ -1,5 +1,5 @@
 # TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*) Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_Ekstrand_Collections_Generic_TwoKeyValueTriple_3">TwoKeyValueTriple(TKeyA, TKeyB, TValue)</a> generic type exposes the following members.
 

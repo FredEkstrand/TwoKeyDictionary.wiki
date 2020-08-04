@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyACollection Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents the collection of A-keys in a Dictionary<TKeyA,TKeyB,TValue>. This class cannot be inherited.
 

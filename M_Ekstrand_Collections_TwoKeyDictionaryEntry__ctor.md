@@ -1,5 +1,5 @@
 # TwoKeyDictionaryEntry Constructor 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes an instance of the TwoKeyDictionaryEntry type with the specified A-key, B-key and value.
 

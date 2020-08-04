@@ -1,5 +1,5 @@
 # ITwoKeyDictionaryEnumerator.AKey Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the A-key of the current dictionary entry.
 

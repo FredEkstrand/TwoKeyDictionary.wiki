@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a collection of A-keys, B-Keys and values.
 

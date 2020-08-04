@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).IsFixedSize Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value that indicates whether the IDictionary has a fixed size.
 

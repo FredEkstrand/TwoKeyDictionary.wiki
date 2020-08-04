@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).ValueCollection Constructor 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the Dictionary<TKeyA,TKeyB,TValue>.ValueCollection class that reflects the values in the specified Dictionary<TKeyA,TKeyB,TValue>.
 

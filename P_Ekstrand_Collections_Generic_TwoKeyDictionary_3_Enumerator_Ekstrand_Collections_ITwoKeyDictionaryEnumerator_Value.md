@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).Enumerator.ITwoKeyDictionaryEnumerator.Value Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the value of the element at the current position of the enumerator.
 

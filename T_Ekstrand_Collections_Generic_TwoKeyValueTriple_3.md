@@ -1,5 +1,5 @@
 # TwoKeyValueTriple(*TKeyA*, *TKeyB*, *TValue*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Defines a A-key,B-key/value triple that can be set or retrieved.
 

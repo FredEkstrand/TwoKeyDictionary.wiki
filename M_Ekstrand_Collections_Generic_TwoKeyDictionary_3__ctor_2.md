@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*) Constructor (TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*), IEqualityComparer(*TKeyA*), IEqualityComparer(*TKeyB*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the Dictionary<TKeyA,TKeyB,TValue> and uses the IEqualityComparer<TKeyA> and IEqualityComparer<TKeyB>.
 

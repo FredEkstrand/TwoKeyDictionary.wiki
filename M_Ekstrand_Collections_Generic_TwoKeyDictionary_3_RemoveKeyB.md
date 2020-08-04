@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).RemoveKeyB Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes the value with the specified B-key from the Dictionary<TKeyA,TKeyB,TValue>.
 

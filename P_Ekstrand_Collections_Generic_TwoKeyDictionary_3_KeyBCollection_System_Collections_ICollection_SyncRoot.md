@@ -1,5 +1,5 @@
 # TwoKeyDictionary(*TKeyA*, *TKeyB*, *TValue*).KeyBCollection.ICollection.SyncRoot Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets an object that can be used to synchronize access to the ICollection.
 
